@@ -5,6 +5,7 @@ Regolamento UE 2024/1689 (AI Act) — obbligo di alfabetizzazione IA in vigore
 dal 2 febbraio 2025.
 
 **Redatto il:** 2026-08-10
+**Ultimo aggiornamento:** 2026-12-06 (aggiunto Gemini per le immagini)
 **Da rivedere:** con cadenza annuale, o prima se cambiano gli strumenti usati
 o il quadro normativo (vedi `docs/ai-facing-feature-checklist.md`).
 
@@ -13,7 +14,11 @@ o il quadro normativo (vedi `docs/ai-facing-feature-checklist.md`).
 - **Claude (Anthropic)** — assistente IA usato per: sviluppo e debug del
   codice di questo sito, stesura di bozze per gli articoli del blog,
   ricerca e verifica di informazioni (incluse normative, come in questo
-  stesso documento).
+  stesso documento). È anche lo strumento usato per la code review
+  assistita descritta nell'articolo del blog dedicato.
+- **Gemini (Google)** — uso occasionale, quasi esclusivamente per generare
+  le immagini di copertina (hero) degli articoli del blog. Non viene usato
+  per scrivere codice o testi.
 
 Nessun altro strumento di IA generativa è attualmente integrato nel
 workflow editoriale o di sviluppo.
